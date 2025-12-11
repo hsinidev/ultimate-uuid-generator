@@ -2,7 +2,7 @@
 
 A professional, enterprise-grade web application for generating Version 4 UUIDs (Universally Unique Identifiers). Engineered for performance, privacy, and SEO, featuring a zero-build architecture for instant deployment.
 
-**🔴 LIVE DEMO:** [doodax.com](https://doodax.com)
+**🔴 LIVE DEMO:** [doodax.com](https://doodax.com/tools/ultimate-uuid-generator/index.html)
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Version](https://img.shields.io/badge/version-4.0.0-green.svg)
